@@ -1,0 +1,75 @@
+# ==============================================================================
+# EduLearn AI — Git Ignore Rules
+# ==============================================================================
+
+# Environment & Secrets (NEVER commit API keys or private credentials)
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+*.pem
+*.key
+credentials*.json
+*service_account*.json
+
+# Python & Pytest
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Node / Frontend Dependencies, Build & Test Artifacts
+frontend/node_modules/
+node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/test-results/
+frontend/playwright-report/
+playwright-report/
+blob-report/
+
+# Local SQLite Databases & Sidecar Files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# User Uploads (NEVER commit student-uploaded materials)
+backend/uploads/
+uploads/
+
+# Historical Backups & Generated Audit Snapshots
+audit/backups/
+
+# Generated School Mode Corpus Database & Extracted Textbook/OCR Data
+# (Keep corpus_engine source code; exclude generated/copyrighted data artifacts)
+corpus_engine/data/
+corpus_engine/reports/
+corpus_engine/.pytest_cache/
+backend/reports/
+
+# Logs, Temporary Files & Local IDE/Tool Caches
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.impeccable/

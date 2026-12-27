@@ -1,0 +1,43 @@
+from app.models.models import (
+    User, Subject, Exam, StudyMaterial, ProcessedDocument,
+    Topic, Summary, Flashcard, FlashcardReview, Quiz, QuizQuestion, QuizAttempt,
+    QuizResponse, TopicPerformance, StudyCalendar, StudyTask,
+    AIRecommendation, CalendarAudit, YouTubeStudyRecord, QuestionBankItem,
+)
+from app.models.school_models import (
+    SchoolProfile,
+    SchoolChapterProgress,
+    SchoolQuestionProgress,
+    SchoolExamSchedule,
+    SchoolStudySession,
+    SchoolGeneratedAnswer,
+)
+
+__all__ = [
+    "User",
+    "Subject",
+    "Exam",
+    "StudyMaterial",
+    "ProcessedDocument",
+    "Topic",
+    "Summary",
+    "Flashcard",
+    "FlashcardReview",
+    "Quiz",
+    "QuizQuestion",
+    "QuizAttempt",
+    "QuizResponse",
+    "TopicPerformance",
+    "StudyCalendar",
+    "StudyTask",
+    "AIRecommendation",
+    "CalendarAudit",
+    "YouTubeStudyRecord",
+    "QuestionBankItem",
+    "SchoolProfile",
+    "SchoolChapterProgress",
+    "SchoolQuestionProgress",
+    "SchoolExamSchedule",
+    "SchoolStudySession",
+    "SchoolGeneratedAnswer",
+]
